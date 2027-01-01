@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="1280" fill="#eae4f5"/><circle cx="360" cy="512" r="250" fill="#fff" opacity="0.6"/>
+<g transform="translate(360 512) scale(1.35)"><rect x="-130" y="-20" width="260" height="60" rx="26" fill="#b3a0d6"/><rect x="-140" y="36" width="280" height="64" rx="28" fill="#55418a" opacity=".55"/><rect x="-124" y="-76" width="248" height="60" rx="26" fill="#55418a"/><path d="M-26-76V-16M26-76V-16" stroke="#b3a0d6" stroke-width="10"/></g>
+<text x="360" y="153.6" text-anchor="middle" font-size="34" letter-spacing="6" fill="#55418a" opacity=".85">NUBELINA</text>
+<text x="360" y="857.6" text-anchor="middle" font-size="77" font-weight="700" fill="#55418a">Ajuar completo</text>
+<text x="360" y="919.6" text-anchor="middle" font-size="38" fill="#55418a">recién nacido</text></svg>

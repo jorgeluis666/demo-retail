@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="1280" fill="#f5eadb"/><circle cx="360" cy="512" r="250" fill="#fff" opacity="0.6"/>
+<g transform="translate(360 512) scale(1.35)"><path d="M-100-60H100L118 140H-118Z" fill="#d9b48a"/><path d="M-50-50V-86Q-50-138 0-138Q50-138 50-86V-50" fill="none" stroke="#7a5530" stroke-width="12"/><path d="M0 72C-46 34-32-8 0 20C32-8 46 34 0 72Z" fill="#7a5530"/></g>
+<text x="360" y="153.6" text-anchor="middle" font-size="34" letter-spacing="6" fill="#7a5530" opacity=".85">NUBELINA</text>
+<text x="360" y="857.6" text-anchor="middle" font-size="90" font-weight="700" fill="#7a5530">Dejaste algo</text>
+<text x="360" y="919.6" text-anchor="middle" font-size="38" fill="#7a5530">en tu bolsa</text></svg>

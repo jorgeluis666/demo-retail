@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="1280" fill="#dcebf7"/><circle cx="360" cy="512" r="250" fill="#fff" opacity="0.6"/>
+<g transform="translate(360 512) scale(1.35)"><g id="m"><path d="M-120-120H-50V30Q-50 52-28 62L10 82Q30 96 18 120Q8 136-18 130L-96 104Q-120 94-120 62Z" fill="#8fb8d8"/><path d="M-120-120H-50V-88H-120Z" fill="#2f5d80"/></g><g transform="translate(110 -14)"><path d="M-70-100H0V40Q0 62 22 72L50 88Q68 102 56 124Q46 138 22 132L-46 110Q-70 100-70 70Z" fill="#8fb8d8"/><path d="M-70-100H0V-68H-70Z" fill="#2f5d80"/></g></g>
+<text x="360" y="153.6" text-anchor="middle" font-size="34" letter-spacing="6" fill="#2f5d80" opacity=".85">NUBELINA</text>
+<text x="360" y="857.6" text-anchor="middle" font-size="67" font-weight="700" fill="#2f5d80">¿Dudas de talla?</text>
+<text x="360" y="919.6" text-anchor="middle" font-size="38" fill="#2f5d80">pregúntanos</text></svg>

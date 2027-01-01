@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="900" fill="#e8ebef"/><circle cx="360" cy="378" r="250" fill="#fff" opacity="0.6"/>
+<g transform="translate(360 378) scale(1.35)"><path d="M-60-130Q0-90 60-130L140-80L112-20L82-36V60Q82 110 34 140H-34Q-82 110-82 60V-36L-112-20L-140-80Z" fill="#a9b3bf"/><path d="M-60-130Q0-90 60-130" fill="none" stroke="#3f4a57" stroke-width="8" stroke-linecap="round"/><g fill="#3f4a57"><circle cx="-16" cy="126" r="5"/><circle cx="0" cy="126" r="5"/><circle cx="16" cy="126" r="5"/></g><path d="M0 26C-34-2-24-34 0-14C24-34 34-2 0 26Z" fill="#3f4a57" opacity=".75"/></g>
+<text x="360" y="108" text-anchor="middle" font-size="34" letter-spacing="6" fill="#3f4a57" opacity=".85">COMPETIDOR C</text>
+<text x="360" y="702" text-anchor="middle" font-size="77" font-weight="700" fill="#3f4a57">20% con código</text>
+<text x="360" y="764" text-anchor="middle" font-size="38" fill="#3f4a57">oferta de Black Week</text></svg>

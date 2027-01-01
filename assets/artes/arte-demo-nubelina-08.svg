@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="1280" fill="#fae3e6"/><circle cx="360" cy="512" r="250" fill="#fff" opacity="0.6"/>
+<g transform="translate(360 512) scale(1.35)"><path d="M-46-140H-20Q0-112 20-140H46L58-40L132 128Q0 160-132 128L-58-40Z" fill="#e5a0ab"/><path d="M-58-40Q0-22 58-40" stroke="#8f3f50" stroke-width="12" fill="none"/><g fill="#8f3f50" opacity=".7"><circle cx="-50" cy="60" r="7"/><circle cx="0" cy="40" r="7"/><circle cx="50" cy="60" r="7"/><circle cx="-26" cy="104" r="7"/><circle cx="26" cy="104" r="7"/></g></g>
+<text x="360" y="153.6" text-anchor="middle" font-size="34" letter-spacing="6" fill="#8f3f50" opacity=".85">NUBELINA</text>
+<text x="360" y="857.6" text-anchor="middle" font-size="63" font-weight="700" fill="#8f3f50">Toda la colección</text>
+<text x="360" y="919.6" text-anchor="middle" font-size="38" fill="#8f3f50">elige la tuya</text></svg>

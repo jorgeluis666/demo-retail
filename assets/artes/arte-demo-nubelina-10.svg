@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="1280" fill="#1d2433"/><circle cx="360" cy="512" r="250" fill="#ffffff" opacity="0.08"/>
+<g transform="translate(360 512) scale(1.35)"><path d="M-120 60Q-110-110 40-116Q120-110 128-10Q96-52 74-20Q110 10 120 60Z" fill="#e8c37a"/><rect x="-140" y="54" width="280" height="54" rx="27" fill="#ffffff"/><circle cx="130" cy="6" r="30" fill="#ffffff"/></g>
+<text x="360" y="153.6" text-anchor="middle" font-size="34" letter-spacing="6" fill="#ffffff" opacity=".85">NUBELINA</text>
+<text x="360" y="857.6" text-anchor="middle" font-size="92" font-weight="700" fill="#ffffff">30% OFF</text>
+<text x="360" y="919.6" text-anchor="middle" font-size="38" fill="#ffffff">Black Week</text></svg>

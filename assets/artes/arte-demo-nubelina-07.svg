@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="1280" fill="#dcebf7"/><circle cx="360" cy="512" r="250" fill="#fff" opacity="0.6"/>
+<g transform="translate(360 512) scale(1.35)"><rect x="-116" y="-30" width="232" height="164" rx="10" fill="#8fb8d8"/><rect x="-130" y="-70" width="260" height="54" rx="10" fill="#2f5d80"/><rect x="-16" y="-70" width="32" height="204" fill="#8fb8d8" stroke="#2f5d80" stroke-width="4"/><path d="M0-72C-70-150-110-90 0-72C110-90 70-150 0-72Z" fill="#2f5d80"/></g>
+<text x="360" y="153.6" text-anchor="middle" font-size="34" letter-spacing="6" fill="#2f5d80" opacity=".85">NUBELINA</text>
+<text x="360" y="857.6" text-anchor="middle" font-size="90" font-weight="700" fill="#2f5d80">Envío gratis</text>
+<text x="360" y="919.6" text-anchor="middle" font-size="38" fill="#2f5d80">solo esta semana</text></svg>

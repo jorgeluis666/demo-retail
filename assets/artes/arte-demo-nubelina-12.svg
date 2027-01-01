@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="1280" fill="#17463a"/><circle cx="360" cy="512" r="250" fill="#ffffff" opacity="0.08"/>
+<g transform="translate(360 512) scale(1.35)"><rect x="-116" y="-30" width="232" height="164" rx="10" fill="#d8574f"/><rect x="-130" y="-70" width="260" height="54" rx="10" fill="#fff6e6"/><rect x="-16" y="-70" width="32" height="204" fill="#d8574f" stroke="#fff6e6" stroke-width="4"/><path d="M0-72C-70-150-110-90 0-72C110-90 70-150 0-72Z" fill="#fff6e6"/></g>
+<text x="360" y="153.6" text-anchor="middle" font-size="34" letter-spacing="6" fill="#fff6e6" opacity=".85">NUBELINA</text>
+<text x="360" y="857.6" text-anchor="middle" font-size="72" font-weight="700" fill="#fff6e6">Primera Navidad</text>
+<text x="360" y="919.6" text-anchor="middle" font-size="38" fill="#fff6e6">regalo listo para dar</text></svg>

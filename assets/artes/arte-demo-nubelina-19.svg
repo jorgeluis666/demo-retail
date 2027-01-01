@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<rect width="720" height="1280" fill="#fae3e6"/><circle cx="360" cy="512" r="250" fill="#fff" opacity="0.6"/>
+<g transform="translate(360 512) scale(1.35)"><path d="M-60-130Q0-90 60-130L140-80L112-20L82-36V60Q82 110 34 140H-34Q-82 110-82 60V-36L-112-20L-140-80Z" fill="#e5a0ab"/><path d="M-60-130Q0-90 60-130" fill="none" stroke="#8f3f50" stroke-width="8" stroke-linecap="round"/><g fill="#8f3f50"><circle cx="-16" cy="126" r="5"/><circle cx="0" cy="126" r="5"/><circle cx="16" cy="126" r="5"/></g><path d="M0 26C-34-2-24-34 0-14C24-34 34-2 0 26Z" fill="#8f3f50" opacity=".75"/></g>
+<text x="360" y="153.6" text-anchor="middle" font-size="34" letter-spacing="6" fill="#8f3f50" opacity=".85">NUBELINA</text>
+<text x="360" y="857.6" text-anchor="middle" font-size="77" font-weight="700" fill="#8f3f50">Últimas tallas</text>
+<text x="360" y="919.6" text-anchor="middle" font-size="38" fill="#8f3f50">solo en outlet</text></svg>
